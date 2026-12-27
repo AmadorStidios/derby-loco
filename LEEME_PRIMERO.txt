@@ -1,0 +1,20 @@
+DERBY LOCO — AMADOR STUDIOS
+Proyecto Android contenedor para el prototipo HTML autónomo.
+
+IMPORTANTE: este ZIP contiene el PROYECTO FUENTE, no un APK ya compilado.
+El entorno donde se preparó no tiene Android SDK ni Gradle instalados, así que no sería honesto decir que el APK ya está generado.
+
+QUÉ INCLUYE
+- app/src/main/assets/index.html: prototipo completo, con portada y narración MP3 integradas en el propio HTML.
+- Una Activity Android con WebView configurado para JavaScript y almacenamiento local.
+- Sin permisos de Internet: el juego se carga desde los recursos internos del APK.
+- minSdk 23 (Android 6.0 o superior).
+
+PARA COMPILAR
+1. Abre/importa esta carpeta en Android Studio (o un entorno Android compatible).
+2. Permite que Gradle descargue el Android Gradle Plugin y el SDK que solicite.
+3. Ejecuta Build > Build APK(s).
+4. El APK de depuración normalmente aparece en app/build/outputs/apk/debug/app-debug.apk.
+
+NOTA DE PRUEBA
+La versión HTML original se conserva sin reescribir su lógica. La envoltura Android debe probarse en el teléfono para verificar audio, pantalla completa, orientación y controles táctiles.
