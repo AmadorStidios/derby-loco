@@ -1,0 +1,9 @@
+DERBY LOCO — paquete PWA preparatorio
+
+Contenido:
+- index.html: prototipo actual empaquetado (arte y voz incrustados).
+- manifest.webmanifest: identidad instalable.
+- sw.js: caché para funcionamiento sin conexión después de la primera carga.
+- icon-192.png / icon-512.png: iconos.
+
+IMPORTANTE: esto todavía NO es un APK. Para instalarlo como PWA en Android, los archivos deben publicarse en un sitio HTTPS. Después se puede abrir con Chrome y elegir “Instalar aplicación” o “Añadir a pantalla principal”. Para generar un APK nativo/TWA hará falta una compilación Android adicional.

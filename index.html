@@ -304,6 +304,14 @@ body.raceMode .raceActions button{min-width:150px}
 @media(prefers-reduced-motion:reduce){#creatorMark{box-shadow:0 2px 8px #0008}}
 
 </style>
+
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DERBY LOCO">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 
 <body class="registrationMode">
@@ -747,5 +755,10 @@ document.addEventListener("fullscreenchange",()=>{
   if(screen.orientation && screen.orientation.unlock)screen.orientation.unlock();
  }
 });
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+ window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(err => console.warn('Offline cache unavailable:', err)));
+}
 </script>
 </body></html>

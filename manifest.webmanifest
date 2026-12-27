@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "DERBY LOCO — AMADOR STUDIOS",
+  "short_name": "DERBY LOCO",
+  "description": "Una creación de AMADOR STUDIOS. Carreras de diversión y sorteos al azar.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080b17",
+  "theme_color": "#101426",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
