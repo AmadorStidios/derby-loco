@@ -1,0 +1,20 @@
+DERBY LOCO — PROYECTO ANDROID INICIAL
+AMADOR STUDIOS
+
+Este proyecto envuelve el index.html del paquete PWA en una aplicación Android WebView.
+El juego queda dentro de la app y puede abrirse sin conexión. No requiere servidor HTTPS.
+
+PARA COMPILAR EN GITHUB:
+1. Crea un repositorio nuevo (recomendado: derby-loco-android).
+2. Sube TODO el contenido de esta carpeta, conservando las carpetas y rutas.
+3. En GitHub abre Actions.
+4. Selecciona "Construir APK de DERBY LOCO".
+5. Pulsa "Run workflow" si no se inició automáticamente.
+6. Cuando termine en verde, abre la ejecución y descarga el artefacto "DERBY-LOCO-APK".
+7. Dentro estará app-debug.apk.
+
+IMPORTANTE:
+- Este es un proyecto inicial de compilación, no un APK ya compilado.
+- El APK debug sirve para instalar y probar; no es una versión firmada para publicar en Google Play.
+- No reemplaza ni modifica el ZIP PWA original.
+- La voz hablada depende de los servicios de síntesis de voz disponibles en el dispositivo.
